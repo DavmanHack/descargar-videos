@@ -20,5 +20,6 @@ Requisitos: Android 10 o superior (ARM 64/32 bits). Las versiones nuevas se inst
 
 - Pega el enlace del video en la app, o
 - En TikTok / Facebook / Instagram / YouTube toca **Compartir → Descargar videos**.
+- Toca una descarga para verla en el **reproductor** de la app y desde ahí enviarla por **WhatsApp** (chats o estado) o compartirla a cualquier otra app.
 
 Úsala solo con contenido propio o que tengas permiso para descargar.
